@@ -43,5 +43,20 @@
     "video_src": "mic.mp4",
     "playlist_file": "mic_tracks.json",
     "show_slowed": false
+  },
+  {
+    "id": "christmas",
+    "title": "Christmas",
+    "title_hindi": "\u0915\u094d\u0930\u093f\u0938\u092e\u0938",
+    "icon": "\ud83c\udf84",
+    "theme": {
+      "accent": "#10b981",
+      "glow_orange": "#ef4444",
+      "glow_indigo": "#10b981",
+      "glass_bg": "rgba(10, 20, 15, 0.75)"
+    },
+    "video_src": "iuwmrSlCvIY",
+    "playlist_file": "christmas_tracks.json",
+    "show_slowed": false
   }
 ]
